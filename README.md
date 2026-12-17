@@ -1,4 +1,4 @@
-# Арина
+# Arina
 
 **Full-stack Developer · Business Automation · AI Integration**
 
