@@ -1,4 +1,4 @@
-# Arina Solodkaya
+# Арина
 
 **Full-stack Developer · Business Automation · AI Integration**
 
